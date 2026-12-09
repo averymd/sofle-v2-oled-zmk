@@ -12,7 +12,7 @@ layers:
   - {t: '8', h: Sft+8}
   - {t: '9', h: Sft+9}
   - {t: '0', h: Sft+0}
-  - {t: '-', h: Sft+-}
+  - DEL
   - {t: TAB, h: Sft+TAB}
   - {t: Q, h: Sft+Q}
   - {t: W, h: Sft+W}
@@ -24,7 +24,7 @@ layers:
   - {t: I, h: Sft+I}
   - {t: O, h: Sft+O}
   - {t: P, h: Sft+P}
-  - BSPC
+  - {t: \, h: Sft+\}
   - LSHIFT
   - {t: A, h: Sft+A}
   - {t: S, h: Sft+S}
@@ -36,8 +36,8 @@ layers:
   - {t: K, h: Sft+K}
   - {t: L, h: Sft+L}
   - {t: ;, h: Sft+;}
-  - {t: '''', h: Sft+'}
-  - LSHIFT
+  - RSHIFT
+  - LCTRL
   - {t: Z, h: Sft+Z}
   - {t: X, h: Sft+X}
   - {t: C, h: Sft+C}
@@ -50,7 +50,7 @@ layers:
   - {t: ',', h: 'Sft+,'}
   - {t: ., h: Sft+.}
   - {t: /, h: Sft+/}
-  - RSHIFT
+  - RCTRL
   - LCTRL
   - Ctl+F12
   - LALT
