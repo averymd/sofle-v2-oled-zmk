@@ -24,7 +24,7 @@ layers:
   - {t: I, h: Sft+I}
   - {t: O, h: Sft+O}
   - {t: P, h: Sft+P}
-  - {t: \, h: Sft+\}
+  - BSPC
   - LSHIFT
   - {t: A, h: Sft+A}
   - {t: S, h: Sft+S}
@@ -51,15 +51,15 @@ layers:
   - {t: ., h: Sft+.}
   - {t: /, h: Sft+/}
   - RCTRL
-  - LCTRL
-  - Ctl+F12
   - LALT
+  - Ctl+F12
+  - {t: \, h: Sft+\}
   - extend
   - SPACE
   - RET
   - raise
   - RALT
-  - DEL
+  - {t: '''', h: Sft+'}
   - ESC
   lower:
   - {t: ▽, type: trans}
