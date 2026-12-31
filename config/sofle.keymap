@@ -82,9 +82,7 @@
         qu: qu {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings
-                = <&macro_tap &kp Q &kp U>
-                ;
+            bindings = <&macro_tap &kp Q &kp U>;
         };
     };
 
@@ -127,7 +125,6 @@
           bindings = <&kp LC(GRAVE)>;
       };
 
-      
       combo_qu {
           timeout-ms = <50>;
           key-positions = <20 21>;
@@ -184,7 +181,6 @@
             >;
 
             // TODO: Some binds are waiting for shifted keycode support.
-dssd
             sensor-bindings = 
                 <&inc_dec_kp LEFT RIGHT>,
                 <&inc_dec_kp DOWN UP>;
